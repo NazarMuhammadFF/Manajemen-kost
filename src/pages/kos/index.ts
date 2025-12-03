@@ -1,0 +1,1 @@
+export { KosPage } from "./KosPage";

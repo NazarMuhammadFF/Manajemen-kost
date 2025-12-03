@@ -1,0 +1,1 @@
+export { PenghuniPage } from "./PenghuniPage";
